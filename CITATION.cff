@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "DSF-Net: a dual-stream spectral-spatial network for detecting AI-generated images"
+type: software
+authors:
+  - family-names: Garibli
+    given-names: Nihat
+    orcid: "https://orcid.org/0009-0003-4755-6356"
+    affiliation: "Baku State University, Baku, Azerbaijan"
+date-released: 2026-08-31
+license: MIT
+repository-code: "https://github.com/nihatgaribli/DSF-Net"
+keywords:
+  - ai-generated-image-detection
+  - cifake
+  - computer-vision
+  - deep-learning
+  - deepfake-detection
+  - frequency-analysis
+  - media-forensics
+  - pytorch
+  - reproducibility
