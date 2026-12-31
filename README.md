@@ -1,16 +1,16 @@
 # DSF-Net - Spectral-Spatial Detection of AI-Generated Images
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25827027.svg)](https://doi.org/10.5281/zenodo.25827027)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c.svg)
+![Dataset](https://img.shields.io/badge/dataset-CIFAKE-lightgrey.svg)
+![Test accuracy](https://img.shields.io/badge/test%20accuracy-95.71%25-brightgreen.svg)
+![Study run twice](https://img.shields.io/badge/study%20run-twice%20end--to--end-purple.svg)
+
 **A dual-stream neural network that detects Stable-Diffusion images by reading the generator
 fingerprint in the Fourier spectrum, plus an honest account of the three design hypotheses that
 turned out to be wrong.**
-
-![Python](https://img.shields.io/badge/python-3.11%2B-blue)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c)
-![Dataset](https://img.shields.io/badge/dataset-CIFAKE-green)
-![Accuracy](https://img.shields.io/badge/test%20accuracy-95.71%25-brightgreen)
-![Replication](https://img.shields.io/badge/study%20run-twice%20end--to--end-purple)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25827027.svg)](https://doi.org/10.5281/zenodo.25827027)
 
 By **Nihat Garibli**.
 
