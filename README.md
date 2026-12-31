@@ -10,6 +10,7 @@ turned out to be wrong.**
 ![Accuracy](https://img.shields.io/badge/test%20accuracy-95.71%25-brightgreen)
 ![Replication](https://img.shields.io/badge/study%20run-twice%20end--to--end-purple)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25827027.svg)](https://doi.org/10.5281/zenodo.25827027)
 
 By **Nihat Garibli**.
 
